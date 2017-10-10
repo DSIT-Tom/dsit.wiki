@@ -5,6 +5,6 @@
 </head>
 
 <body>
-	<a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/DSIT-Tom/dsit/master/aggaming_ios.plist"><h1>点击下载</h1></a>
+	<a href="https://raw.githubusercontent.com/DSIT-Tom/dsit/master/aggaming_ios.plist"><h1>点击下载</h1></a>
 </body>
 </html>
