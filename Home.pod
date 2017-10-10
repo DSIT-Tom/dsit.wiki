@@ -120,24 +120,24 @@ $(function(){
 
 <body>
 	<div id="wechat" style="display: none; width: 100%">
-		<img alt="" src="images/new/wechat_help_sc.png" style="width: 100%">
+		<img alt="" src="https://www.agapp.net:14443/vip/images/new/wechat_help_sc.png" style="width: 100%">
 	</div>
 	<div id="browser">
-	<div id="horizontal" style="margin-left: auto;margin-right: auto;background-image: url('images/new/horizontal.png'); width: 100%; height: 170%; background-repeat: no-repeat;background-size:100%">
+	<div id="horizontal" style="margin-left: auto;margin-right: auto;background-image: url('https://www.agapp.net:14443/vip/images/new/horizontal.png'); width: 100%; height: 170%; background-repeat: no-repeat;background-size:100%">
 		<a href="http://agmbet.com/ios9/index.html">
-			<img alt="" src="images/new/btn_install_guide.png" style="margin-top: 33%; margin-left: 52%;width: 36%;">
+			<img alt="" src="https://www.agapp.net:14443/vip/images/new/wechat_help_sc.png" style="margin-top: 33%; margin-left: 52%;width: 36%;">
 		</a>
 		<a href="itms-services://?action=download-manifest&url=https://www.agapp.net/universal/aggaming_ios.plist">
 		<!-- <a href="http://agin.cc/ios9/index.html" style="position: relative; display:inline-block;width: 31%; margin-left: 54%; margin-top: 33%;">
 			<span style="text-align: left; color: #ab9984;font-size: x-large;font-family: 黑体;display: inherit; position: absolute; z-index: 2; padding-left: 35%; padding-top: 16%">IOS 系統<br/>版本安裝指南</span> -->
 			
 		<!-- </a> -->
-		<img alt="" src="images/new/install_btn.png" style="margin-top: 1%;margin-left: 45%;width:30%"></a><br>
+		<img alt="" src="https://www.agapp.net:14443/vip/images/new/install_btn.png" style="margin-top: 1%;margin-left: 45%;width:30%"></a><br>
 		<div style="width:54%; margin-left:45%;font-size:16px">
 			<span class="update_time" style="color: #ffffff;font-size:1em; font-family: 黑体">更新日期：&nbsp;2016年1月7日</span>
 		</div>
 	</div>
-	<div id="vertical" style="background-image: url('images/new/vertical.png');width: 100%; height: 120%;background-repeat: no-repeat;background-size:100%;text-align:center;padding-top: 3%">
+	<div id="vertical" style="background-image: url('https://www.agapp.net:14443/vip/images/new/vertical.png');width: 100%; height: 120%;background-repeat: no-repeat;background-size:100%;text-align:center;padding-top: 3%">
 		<span style="color: white;font-size: xx-large;font-family: 黑体;">AG手机客户端</span>
 		<span style="color: #856943;font-size: xx-large;font-family: 黑体;display: inherit;padding-top: 43%;padding-left: 58%;text-align: left;">
 			·&nbsp;手机上咪牌更逼真<br>
@@ -145,10 +145,10 @@ $(function(){
 			·&nbsp;跨越地域随时显示
 		</span>
 		<a href="http://agmbet.com/ios9/index.html">
-			<img alt="" src="images/new/btn_install_guide.png" style="margin-top: 0%; margin-left: 54%;width: 40.15%;">
+			<img alt="" src="https://www.agapp.net:14443/vip/images/new/btn_install_guide.png" style="margin-top: 0%; margin-left: 54%;width: 40.15%;">
 		</a>
 		<a href="itms-services://?action=download-manifest&url=https://www.agapp.net/universal/aggaming_ios.plist">
-		<img alt="" src="images/new/install_btn.png" style="margin-top: 25%;width: 60%;"></a><br><br><br>
+		<img alt="" src="https://www.agapp.net:14443/vip/images/new/install_btn.png" style="margin-top: 25%;width: 60%;"></a><br><br><br>
 		<span class="update_time" style="color: #ab9984;font-size: xx-large;font-family: 黑体;display: inherit;">更新日期：&nbsp;2017年1月7日</span>
 		<span style="color: #ab9984;font-size: x-large;font-family: 黑体;text-align: left;padding-left: 5%;width: 85%;">
 			<br><br><br><br><br><br>登入AG手机客户端即可投进更高层次的博娱世界。无论何时，只要一机在手，配合更强视觉触控，媲美亲临现场，刺激感倍升。
