@@ -1,1 +1,1 @@
-# [点击下载](itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/DSIT-Tom/dsit/master/aggaming_ios.plist)
+# [点击下载](https://raw.githubusercontent.com/DSIT-Tom/dsit/master/aggaming_ios.plist)
